@@ -1,0 +1,80 @@
+
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inclusive Event Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="https://www.zarla.com/images/zarla-top-events-1x1-2400x2400-20211123-bqqrkv33v8mj9cwqtrjt.png?crop=1:1,smart&width=250&dpr=2" alt="Event Logo" class="logo" />
+      <h1>Inclusive Event Planner</h1>
+      <p>Plan events that everyone can enjoy 🎉</p>
+    </header>
+
+    <section class="filter-section">
+      <h2>🎯 Filter Events</h2>
+      <select id="eventType">
+        <option value="">-- Event Type --</option>
+        <option value="birthday">🎂 Birthday</option>
+        <option value="wedding">💍 Wedding</option>
+        <option value="kids">🧒 Kids Program</option>
+        <option value="community">🏘 Community Festival</option>
+        <option value="workshop">📚 Educational Workshop</option>
+      </select>
+
+      <select id="accessibility">
+        <option value="">-- Accessibility --</option>
+        <option value="wheelchair">♿ Wheelchair</option>
+        <option value="Seating accommodations">🪑 Seating accommodations</option>
+        <option value="Accessible restrooms">🚻 Accessible reestrooms</option>
+        <option value="Extra Speakers">🎤 Extra Speakers</option>
+      </select>
+
+      <button onclick="filterEvents()">Apply Filters</button>
+    </section>
+
+    <section class="event-list" id="eventList">
+      <!-- Events will appear here -->
+    </section>
+
+    <section class="organizer-form">
+  <h2>📢 Organize an Event</h2>
+  <form onsubmit="submitEvent(event)">
+    <input type="text" id="orgName" placeholder="Your Name" required />
+    <input type="email" id="orgEmail" placeholder="Your Gmail (e.g., you@gmail.com)" pattern=".+@gmail\.com" required />
+    <input type="tel" id="orgPhone" placeholder="Contact Number (e.g., 9876543210)" pattern="[0-9]{10}" required />
+
+    <select id="orgEventType" required>
+      <option value="">-- Select Event Type --</option>
+      <option value="birthday">🎂 Birthday</option>
+      <option value="wedding">💍 Wedding</option>
+      <option value="kids">🧒 Kids Program</option>
+      <option value="community">🏘 Community Festival</option>
+      <option value="workshop">📚 Educational Workshop</option>
+    </select>
+
+    <select id="orgAccess" required>
+      <option value="">-- Select Accessibility --</option>
+      <option value="wheelchair">♿ Wheelchair Accessible</option>
+      <option value="Accessible reestrooms">🚻 Accessible reestrooms</option>
+      <option value="Extra Speakers">🎤 Extra Speakers</option>
+      <option value="Seating accommodations">🪑Seating accommodations</option>
+    </select>
+    <form onsubmit="submitEvent(event)">
+
+
+    <button type="submit">Submit Event</button>
+  </form>
+</section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+  
